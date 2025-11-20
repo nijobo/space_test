@@ -1,0 +1,129 @@
+html.dark {
+  color-scheme: dark;
+}
+
+.slider-toggle {
+  width: 60px;
+  height: 30px;
+  border-radius: 30px;
+  border: 2px solid #888;
+  background: #eaeaea;
+  cursor: pointer;
+  position: relative;
+  padding: 0;
+  margin-right: 10px;
+  transition: background 0.25s, border-color 0.25s;
+}
+
+.slider-toggle.dark {
+  background: #333;
+  border-color: #aaa;
+}
+
+.knob {
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 1px;
+  left: 2px;
+  transition: transform 0.25s;
+}
+
+.slider-toggle.dark .knob {
+  transform: translateX(28px);
+}
+
+/* button {
+    border: none;
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid currentColor;
+    text-box: cap alphabetic;
+    padding: 1cap;
+    border-radius: 5px;
+    cursor: pointer;
+  } */
+
+:root {
+  /* Colours */
+  --color-bg: #7c3f33; /* page background /*
+
+  /*** Light / dark-mode ***/
+  color-scheme: light;
+
+  --color-bg: light-dark(#7c3f33, #1d1d1d);
+  --background-primary: light-dark(#000, #1b1b1b);
+
+  /* Header */
+  --color-head-bg: #c62127;
+
+  /* Logotype */
+  --color-logotype-bg: ;
+  --color-text-logotype: #c1bfb8;
+  --font-logotype-size: 1rem;
+
+  /* Global menu */
+  --color-menu-bg: #f3746c;
+  /* Links */
+  --color-link-bg: #ef4136;
+  /*--color-link-hover: #fff; /* used */
+  /*--color-link-active: #99958f; /* used */
+  --border-radius-links: 1px;
+
+  /* Headlines og rubrik */
+  --font-h1-size: 3rem;
+  --font-sub1-size: 1.1rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1.5rem;
+  --color-headline-bg: #c62127;
+  --color-headline-text-page: #000000;
+
+  /* Tekst */
+  --color-text: #000;
+  --color-text-inverted: #1a1a1a;
+
+  /*  Marginer */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  /* Cards */
+  --color-card-bg: #d6d6d6;
+  --color-cta-card-bg: #ef4136;
+  /* news-cards */
+  --color-news-bg: #d6d6d6;
+  --color-news-bg-inverted: #9a9a9a;
+  --color-cta-newscard-bg: #fbb040;
+  --color-cta-newscard-bg-inverted: #fbb040;
+
+  /* Fonts */
+  --font-family-sans: "Rubik", ui-sans-serif;
+  --font-weight-light: 600;
+  /*
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: #000000;
+  --color-infobox-1-bg: #f3746c;
+  --color-infobox-2-bg: #ee372b;
+}
+
+/*** summery ***/
+.sum_bg {
+  color: lightgray;
+}
